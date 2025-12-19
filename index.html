@@ -1,125 +1,154 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <title>Naughty or Nice List</title>
-        <!-- Required meta tags -->
-        <meta charset="utf-8" />
-        <meta
-            name="viewport"
-            content="width=device-width, initial-scale=1, shrink-to-fit=no"
-        />
+  <head>
+    <title>Naughty or Nice? | Hanukkah Edition</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-        <!-- Bootstrap CSS v5.2.1 -->
-        <link
-            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
-            rel="stylesheet"
-            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
-            crossorigin="anonymous"
-        />
-        <link rel="stylesheet" href="style.css">
-    </head>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-    <body>
-        <header>
-            <!-- place navbar here -->
-        </header>
-        <main>
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-12">
-                        <div class="card">
-                            <img class="card-img-top" src="holder.js/100x180/" alt="Title" />
-                            <div class="card-body">
-                                <h4 class="card-title">Lets find out is you are on the Naughty or Nice List!!</h4>
-                                <p class="card-text">Answer each question. Blank counts as a NO.</p>
-                                <div class="mb-3">
-                                    <label for="q1" class="form-label fw-semibold">Do you say “please” and “thank you”?</label>
-                                    <select id="q1" class="form-select">
-                                        <option value="">Choose...</option>
-                                        <option value="true">Yes</option>
-                                        <option value="false">No</option>
-                                    </select>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="q2" class="form-label fw-semibold">Do you follow the rules most of the time?</label>
-                                    <select id="q2" class="form-select">
-                                        <option value="">Choose...</option>
-                                        <option value="true">Yes</option>
-                                        <option value="false">No</option>
-                                    </select>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="q3" class="form-label fw-semibold">Do you use kind words instead of mean words?</label>
-                                    <select id="q3" class="form-select">
-                                        <option value="">Choose...</option>
-                                        <option value="true">Yes</option>
-                                        <option value="false">No</option>
-                                    </select>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="q4" class="form-label fw-semibold">Do you help someone when they need it?</label>
-                                    <select id="q4" class="form-select">
-                                        <option value="">Choose...</option>
-                                        <option value="true">Yes</option>
-                                        <option value="false">No</option>
-                                    </select>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="q5" class="form-label fw-semibold">Do you listen to adults when they ask you to do something?</label>
-                                    <select id="q5" class="form-select">
-                                        <option value="">Choose...</option>
-                                        <option value="true">Yes</option>
-                                        <option value="false">No</option>
-                                    </select>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="q6" class="form-label fw-semibold">Do you help clean up when asked?</label>
-                                    <select id="q6" class="form-select">
-                                        <option value="">Choose...</option>
-                                        <option value="true">Yes</option>
-                                        <option value="false">No</option>
-                                    </select>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="q7" class="form-label fw-semibold">Are you kind to other kids?</label>
-                                    <select id="q7" class="form-select">
-                                        <option value="">Choose...</option>
-                                        <option value="true">Yes</option>
-                                        <option value="false">No</option>
-                                    </select>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="q8" class="form-label fw-semibold">Do you tell the truth?</label>
-                                    <select id="q8" class="form-select">
-                                        <option value="">Choose...</option>
-                                        <option value="true">Yes</option>
-                                        <option value="false">No</option>
-                                    </select>
-                                </div>
-                                <button class="btn btn-lg" onclick="checkNaughtyOrNice()">
-                                    Check My Status
-                                </button>
-                            </div>
-                        </div>
-                        
-                    </div>
+  <body class="bg-light">
+    <!-- Dreidels -->
+<div class="dreidel">🕎</div>
+<div class="dreidel">🎲</div>
+<div class="dreidel">🕎</div>
+
+<!-- Gelt -->
+<div class="gelt">🪙</div>
+<div class="gelt">🪙</div>
+<div class="gelt">🪙</div>
+
+<!-- Menorah -->
+<div class="menorah">🕯️</div>
+
+    <main class="py-5">
+      <div class="container">
+  <div class="row justify-content-center">
+    <div class="col-12 col-lg-10">
+
+            <div class="card shadow-lg border-0">
+              <div class="card-header text-center bg-primary text-white">
+                <h2 class="mb-0">Naughty or Nice?</h2>
+                <p class="mb-0">Hanukkah Edition ✨</p>
+              </div>
+
+              <div class="card-body p-4">
+                <p class="text-center text-muted">
+                  Answer each question honestly.<br />
+                  Blank answers count as <strong>No</strong>.
+                </p>
+
+                <!-- Question 1 -->
+                <div class="mb-3">
+                  <label for="q1" class="form-label fw-semibold">
+                    Did you help someone without being asked?
+                  </label>
+                  <select id="q1" class="form-select">
+                    <option value="">Choose…</option>
+                    <option value="nice">Yes</option>
+                    <option value="naughty">No</option>
+                  </select>
                 </div>
-            </div>
-        </main>
-        <footer>
-            <!-- place footer here -->
-        </footer>
-        <script src="script.js"></script>
-        <script
-            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-            crossorigin="anonymous"
-        ></script>
 
-        <script
-            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
-            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
-            crossorigin="anonymous"
-        ></script>
-    </body>
+                <!-- Question 2 -->
+                <div class="mb-3">
+                  <label for="q2" class="form-label fw-semibold">
+                    Are you kind to other kids?
+                  </label>
+                  <select id="q2" class="form-select">
+                    <option value="">Choose…</option>
+                    <option value="nice">Yes</option>
+                    <option value="naughty">No</option>
+                  </select>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="mb-3">
+                  <label for="q3" class="form-label fw-semibold">
+                    Do you use kind words instead of mean words?
+                  </label>
+                  <select id="q3" class="form-select">
+                    <option value="">Choose…</option>
+                    <option value="nice">Yes</option>
+                    <option value="naughty">No</option>
+                  </select>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="mb-3">
+                  <label for="q4" class="form-label fw-semibold">
+                    Did you tell the truth, even when it was hard?
+                  </label>
+                  <select id="q4" class="form-select">
+                    <option value="">Choose…</option>
+                    <option value="nice">Yes</option>
+                    <option value="naughty">No</option>
+                  </select>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="mb-3">
+                  <label for="q5" class="form-label fw-semibold">
+                    Did you do what you were asked the first time?
+                  </label>
+                  <select id="q5" class="form-select">
+                    <option value="">Choose…</option>
+                    <option value="nice">Yes</option>
+                    <option value="naughty">No</option>
+                  </select>
+                </div>
+
+                <!-- Question 6 -->
+                <div class="mb-3">
+                  <label for="q6" class="form-label fw-semibold">
+                    Do you help clean up when asked?
+                  </label>
+                  <select id="q6" class="form-select">
+                    <option value="">Choose…</option>
+                    <option value="nice">Yes</option>
+                    <option value="naughty">No</option>
+                  </select>
+                </div>
+
+                <!-- Question 8 -->
+                <div class="mb-4">
+                  <label for="q8" class="form-label fw-semibold">
+                    Did you make a good choice when no one was watching?
+                  </label>
+                  <select id="q8" class="form-select">
+                    <option value="">Choose…</option>
+                    <option value="nice">Yes</option>
+                    <option value="naughty">No</option>
+                  </select>
+                </div>
+
+                <div class="d-grid">
+                  <button
+                    class="btn btn-warning btn-lg fw-bold"
+                    onclick="checkNaughtyOrNice()"
+                  >
+                    🔍 Check My Hanukkah Status
+                  </button>
+                </div>
+              </div>
+
+              <div class="card-footer text-center text-muted">
+                <small>Every good choice adds more light 🕯️</small>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"></script>
+  </body>
 </html>
