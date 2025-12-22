@@ -14,18 +14,6 @@
   </head>
 
   <body class="bg-light">
-    <!-- Dreidels -->
-<div class="dreidel">🕎</div>
-<div class="dreidel">🎲</div>
-<div class="dreidel">🕎</div>
-
-<!-- Gelt -->
-<div class="gelt">🪙</div>
-<div class="gelt">🪙</div>
-<div class="gelt">🪙</div>
-
-<!-- Menorah -->
-<div class="menorah">🕯️</div>
 
     <main class="py-5">
       <div class="container">
@@ -116,24 +104,31 @@
                   </select>
                 </div>
 
-                <!-- Question 8 -->
+                <!-- Question 7-->
                 <div class="mb-4">
-                  <label for="q8" class="form-label fw-semibold">
+                  <label for="q7" class="form-label fw-semibold">
                     Did you make a good choice when no one was watching?
                   </label>
-                  <select id="q8" class="form-select">
+                  <select id="q7" class="form-select">
                     <option value="">Choose…</option>
                     <option value="nice">Yes</option>
                     <option value="naughty">No</option>
                   </select>
                 </div>
 
-                <div class="d-grid">
+                <div class="d-grid gap-2">
                   <button
                     class="btn btn-warning btn-lg fw-bold"
                     onclick="checkNaughtyOrNice()"
                   >
                     🔍 Check My Hanukkah Status
+                  </button>
+                  <button
+                    class="btn btn-secondary btn-lg fw-bold"
+                    onclick="resetQuiz()"
+                    style="display: none;"
+                  >
+                    🔄 Start Over
                   </button>
                 </div>
               </div>
